@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kontakt – Kulturkiste Oederan</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin:0;
+    font-family:'Unbounded', sans-serif;
+    background:#FFF5E1;
+    color:#2A2A2A;
+    opacity:0;
+    animation:fadeIn 1.2s ease-out forwards;
+  }
+  @keyframes fadeIn { to { opacity:1; } }
+
+  nav {
+    background:#F9F6EE;
+    padding:15px 30px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    font-weight:600;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:100;
+  }
+  nav a { color:#D4A96C; text-decoration:none; }
+  nav a:hover { text-decoration:underline; }
+  .site-name {
+    color:#CBA86B;
+    font-weight:bold;
+    font-size:1.3rem;
+    margin-right:auto;
+  }
+
+  .page-header {
+    padding:90px 20px 60px;
+    text-align:center;
+    background:#FFF5E1;
+  }
+
+  .page-header h1 {
+    font-size:3rem;
+    margin:0;
+    color:#2A2A2A;
+  }
+
+  .section {
+    padding:70px 20px;
+    max-width:1000px;
+    margin:0 auto;
+  }
+
+  .section h2 {
+    color:#CBA86B;
+    margin-bottom:25px;
+    text-align:center;
+  }
+
+  .text-box {
+    background:#FFFFFF;
+    padding:40px;
+    border-radius:8px;
+    line-height:1.7;
+    box-shadow:0 4px 14px rgba(0,0,0,0.05);
+    margin-bottom:50px;
+    text-align:center;
+  }
+
+  .contact-grid {
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+  }
+
+  .contact-item {
+    flex:1 1 250px;
+    background:#FFFFFF;
+    padding:30px;
+    border-radius:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+    text-align:center;
+  }
+
+  .contact-item h3 {
+    color:#D4A96C;
+    margin-bottom:10px;
+  }
+
+  .contact-item p {
+    margin:0;
+    color:#4A4A4A;
+  }
+
+  footer {
+    background:#FDF1D6;
+    color:#2A2A2A;
+    text-align:center;
+    padding:40px 20px;
+    font-size:.9rem;
+    border-top:3px solid #CBA86B;
+  }
+  footer a {
+    color:#D4A96C;
+    text-decoration:none;
+    font-weight:600;
+  }
+  footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="site-name">Kulturkiste Oederan</span>
+  <a href="test2KKO.html">Start</a>
+  <a href="about.html">Über uns</a>
+  <a href="shop.html">Shop</a>
+  <a href="projekte.html">Projekte</a>
+  <a href="contact.html">Kontakt</a>
+</nav>
+
+<header class="page-header">
+  <h1>Kontakt</h1>
+</header>
+
+<section class="section">
+
+  <div class="text-box">
+    <p>
+      Du hast Fragen, Ideen oder möchtest mit uns zusammenarbeiten?<br>
+      Wir freuen uns über jede Nachricht und jeden Austausch.
+    </p>
+  </div>
+
+  <h2>So erreichst du uns</h2>
+
+  <div class="contact-grid">
+    <div class="contact-item">
+      <h3>E-Mail</h3>
+      <p>kulturkisteoederan@gmail.com</p>
+    </div>
+
+    <div class="contact-item">
+      <h3>Adresse</h3>
+      <p>
+        Wir suchen nach einer Anschrift!
+      </p>
+    </div>
+
+    <div class="contact-item">
+      <h3>Social Media</h3>
+      <p>
+        Instagram: @kulturkiste.oederan<br>
+        Facebook: KulturKiste Oederan  
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 Kulturkiste Oederan |
+  <a href="impressum.html">Impressum</a> |
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kulturkiste Oederan</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin:0;
+    font-family:'Unbounded', sans-serif;
+    background:#FFF5E1; /* Creme */
+    color:#2A2A2A;
+    opacity:0;
+    animation:fadeIn 1.5s ease-out forwards;
+  }
+  @keyframes fadeIn { to { opacity:1; } }
+
+  nav {
+    background:#F9F6EE; /* Elfenbein */
+    padding:15px 30px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    font-weight:600;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:100;
+  }
+  nav a { color:#D4A96C; /* Sand */ text-decoration:none; }
+  nav a:hover { text-decoration:underline; }
+  .site-name { color:#CBA86B; /* Champagner */ font-weight:bold; font-size:1.3rem; margin-right:auto; }
+
+  .hero {
+    height:80vh;
+    background: url('logo.png') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+  }
+
+  .hero-content {
+    position:relative;
+    max-width:800px;
+    padding:20px;
+  }
+
+  .hero-content h1 { font-size:3rem; margin-bottom:10px; color:#2A2A2A; }
+  .hero-content h2 { font-size:1.5rem; margin-bottom:20px; font-weight:normal; color:#4A4A4A; }
+
+  .hero-content a {
+    display:inline-block;
+    background:#FDF1D6; /* Vanille */
+    color:#2A2A2A;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    transition:0.3s;
+  }
+  .hero-content a:hover { background:#E6D7B9; transform:scale(1.05); }
+
+  .section { padding:60px 20px; max-width:1200px; margin:0 auto; }
+  .section h2 { color:#CBA86B; text-align:center; margin-bottom:40px; }
+
+  .features {
+    display:flex; flex-wrap:wrap; gap:30px; justify-content:center;
+  }
+  .feature {
+    background:#FFFFFF; /* Naturweiß */
+    padding:30px;
+    border-radius:8px;
+    flex:1 1 250px;
+    text-align:center;
+    transition:0.3s;
+    text-decoration:none;
+    color:#2A2A2A;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  }
+  .feature:hover {
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  }
+  .feature h3 { color:#D4A96C; margin-bottom:10px; }
+  .feature p { font-size:0.95rem; color:#4A4A4A; }
+
+  .text-section {
+    background:#FFFFFF; /* Naturweiß */
+    border-radius:8px;
+    padding:30px;
+    line-height:1.6;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  }
+
+  footer {
+    background:#FDF1D6; /* Vanille */
+    color:#2A2A2A;
+    text-align:center;
+    padding:40px 20px;
+    font-size:.9rem;
+    border-top:3px solid #CBA86B; /* Champagner */
+  }
+  footer a { color:#D4A96C; text-decoration:none; font-weight:600; }
+  footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<nav>
+  <span class="site-name">Kulturkiste Oederan</span>
+  <a href="index.html">Start</a>
+  <a href="about.html">Über uns</a>
+  <a href="shop.html">Shop</a>
+  <a href="projekte.html">Projekte</a>
+  <a href="contact.html">Kontakt</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+  </div>
+</section>
+
+<section class="section">
+  <h2>Unsere Angebote</h2>
+  <div class="features">
+    <a href="shop.html" class="feature">
+      <h3>Shop</h3>
+      <p>Bücher, Kalender, Fanartikel, hier findest du alles rund um Oederan</p>
+    </a>
+    <a href="about.html" class="feature">
+      <h3>Über uns</h3>
+      <p>Ein Ort für Austausch, Inspiration und Begegnung für alle Altersgruppen.</p>
+    </a>
+    <a href="contact.html" class="feature">
+      <h3>Kontakt</h3>
+      <p>Fragen? Ideen? Wir sind für dich da.</p>
+    </a>
+    <a href="projekte.html" class="feature">
+      <h3>Projekte</h3>
+      <p>Hier Findest du, voran wir gerade Arbeiten, und was dich demnächt erwartet.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Was ist die KulturKisteOederan?</h2>
+  <div class="text-section">
+    <p>Die Kulturkiste Oederan ist ein kreatives Projekt, das Menschen, Ideen und Geschichten verbindet.<br>
+Wir möchten Kultur sichtbar machen, Neues denken und kreative Projekte teilen.<br><br>
+
+Ob Buch, kreatives Experiment oder geplantes Medienprojekt:
+Die Kulturkiste zeigt, was möglich ist, inspiriert und regt dazu an, selbst kreativ zu werden.<br><br>
+
+Unser Fokus liegt auf Offenheit, Kreativität und gemeinschaftlichem Austausch, unabhängig davon, ob man vor Ort oder online teilnimmt.
+Wir schaffen Räume im Denken, fördern Ideen und bringen Menschen über Projekte zusammen.</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Kulturkiste Oederan | <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a>
+</footer>
+</body>
+</html>
+
